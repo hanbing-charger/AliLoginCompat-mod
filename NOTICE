@@ -1,0 +1,12 @@
+This repository contains a modified build of AliLoginCompat.
+
+Upstream: LIghtJUNction/AliLoginCompat
+  https://github.com/LIghtJUNction/AliLoginCompat
+  License: Apache-2.0
+
+Modifications (2026-12-18, by hanbing-charger):
+  - libalilogincompat.so binary patches (idlefish matcher 0x00/0x11, taobao profile 6.8.261102)
+  - new PopDenyCloser Xposed entry class
+  - build/patch scripts and documentation
+
+The original LICENSE (Apache-2.0) is included in this repository.
